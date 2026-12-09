@@ -1,0 +1,4 @@
+PySide6>=6.6,<7
+Pillow>=10,<13
+pyserial>=3.5,<4
+qtawesome>=1.4,<2
