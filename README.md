@@ -1,7 +1,12 @@
 
 # TURZX Theme Editor
 
-<!-- ![TURZX Theme Editor](docs/images/screenshot.png) -->
+<p align="center">
+  <img src="docs/images/screenshot.png"
+       alt="TURZX Theme Editor"
+       width="480"
+       height="320">
+</p>
 
 **TURZX Theme Editor (Turing Theme Studio)** is an unofficial visual theme designer for the **3.5-inch Turing/TURZX Smart Screen**.  
 Create and customize monitoring dashboards using a drag-and-drop canvas design.  
