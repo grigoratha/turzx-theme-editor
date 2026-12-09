@@ -47,6 +47,10 @@ Background and UI images must match the theme's exact pixel dimensions.
 The project uses  
 **PySide6**, **Pillow**, **pyserial**, and **QtAwesome**.
 
+### Standalone  
+Standalone Windows 64-bit executable. Simply download and run — **no installation or Python environment required**.  
+[Download TURZX Theme Editor v0.45.52](https://github.com/grigoratha/turzx-theme-editor/releases/tag/v0.45.52)
+
 ## License
 TURZX Theme Editor is **source-available for noncommercial use** under the [PolyForm Noncommercial License 1.0.0](LICENSE.md). Noncommercial use, modification, and redistribution are permitted subject to the license terms.
 
